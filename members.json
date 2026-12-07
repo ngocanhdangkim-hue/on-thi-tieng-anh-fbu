@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "salt": "771458098cfd3de192204a6a849eee2c",
+ "admin": {
+  "h": "eb353be1d8f3e5a7cc3941e25588a1f0a3c472c1b590abffc60b696ad2eb4f78",
+  "kdf": "1103cc0bf13b4c60b3aa5b90fe5b3d36",
+  "check": {
+   "iv": "9VapnyN7mDW6W5Ze",
+   "c": "gr0+CtRN8/0KW80B3wTdTVzuv7v7P9MI"
+  }
+ },
+ "members": [],
+ "updated": 1796636689953
+}
